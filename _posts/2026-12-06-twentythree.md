@@ -2,7 +2,7 @@
 layout: post
 title: "Twentythree" 
 tags: anniversary
-image: /assets/images/23.jpeg
+image: /assets/images/23.jpg
 ---
 
 Some days feel like shit. Some days I feel like I’m very lucky to be alive. Life is just full of mood swings like that. Another year has passed, and now I’m one year older. We all know time is a social construct, but it’s always staggering to realize that, for three hundred and sixty days, your body continued to function, mature, and… simply age. You get older day by day, so when your birthday comes around, what happens to your body is trivial at best. You don’t automatically develop joint issues as soon as you turn fifty, and that leaves the conversation to an honest reflection on what happened during those three hundred-plus days. Which, I have to admit, means that over the past year, I have not achieved much in any of the aspects of my life that I am most desperate to improve: career and relationships. Some failed attempts, yes, and they radicalized me so much that I became more dormant of trying.
